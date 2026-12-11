@@ -224,12 +224,12 @@ export default async function handler(req, res) {
   // ========================================
   const caption =
     "╔═══━━━─── • ───━━━═══╗\n" +
-    "      𓆩 🏆 𓆪 ◀ B A N ▶ 𓆩 🏆 𓆪\n" +
+    "      𓆩 🏆 𓆪 ◀ V I P ▶ 𓆩 🏆 𓆪\n" +
     "        𖤐 AUTO FEEDBACK 𖤐\n" +
     "╚═══━━━─── • ───━━━═══╝\n" +
-    "🏆 V I P PUBG  🏆\n" +
+    "🏆  PUBG MOBILE 🏆\n" +
     "🔥 AUTO FEEDBACK 🔥\n" +
-    "🦠 Bahan:VIP V1\n" +
+    "🦠 Bahan: VIP BAN  V1\n" +
     htmlEscape(pubgDisplay) +
     "\n" +
     "👤 Nickname: " +
