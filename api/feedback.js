@@ -227,9 +227,9 @@ export default async function handler(req, res) {
     "      𓆩 🏆 𓆪 ◀ B A N ▶ 𓆩 🏆 𓆪\n" +
     "        𖤐 AUTO FEEDBACK 𖤐\n" +
     "╚═══━━━─── • ───━━━═══╝\n" +
-    "🏆PUBG⚡FLASH 🏆\n" +
+    "🏆 V I P PUBG  🏆\n" +
     "🔥 AUTO FEEDBACK 🔥\n" +
-    "🦠 V I P: BAHAN VIP V14\n" +
+    "🦠 Bahan:VIP V1\n" +
     htmlEscape(pubgDisplay) +
     "\n" +
     "👤 Nickname: " +
